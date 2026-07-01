@@ -1,0 +1,266 @@
+canonical_identifier: bkk:krp/KR6n0013/v1
+canonical_location: https://kanripo.org/bkk/KR6n0013/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 地持論義記
+  identifiers:
+    alt_id:
+    - X39n0704
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X39/X39n0704.xml
+    old_id: X39n0704
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0013_000.yaml, hash: 'sha256:f7f5c3f4000524d647bb22c1d6ccb17d7c6c856adb45513fb5002701fb7afa9e'}
+  - {seq: 2, filename: KR6n0013_002.yaml, hash: 'sha256:b6ba76e7690b72ecac168c43d8feedc89195b16ba0b5fa8fde12db7cb905a7b9'}
+  - {seq: 3, filename: KR6n0013_003.yaml, hash: 'sha256:3cd86d3e982395ecbab38c8f629dce6750805756eb01b00bb0a020b4db9896d6'}
+  - {seq: 4, filename: KR6n0013_004.yaml, hash: 'sha256:b4cf3213c5bfc96bfc81b81db135b53d9562a5261855f994ca1bb09990015a40'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6n0013_002.markers.yaml, hash: 'sha256:b76902fee2665cfdfe4c717c82723604b1f6415bcc15962ad41797e525f99c25'}
+  - {seq: 3, role: markers, filename: assets/KR6n0013_003.markers.yaml, hash: 'sha256:55be5c9bf88768405c35c66db7a2d86f49ab128df2e33ffa1568995e53ff7957'}
+  - {seq: 4, role: markers, filename: assets/KR6n0013_004.markers.yaml, hash: 'sha256:14375dff223e9d0877a80c3871adb4239688abcc25b5fb653e0c629601a9243c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6n0013_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 21849
+  label: 地持論義記第三之下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 論本第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 戒品第十之餘
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-mulu-3
+    span:
+    - body
+    - 12796
+    - 12796
+  label: 論本第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-mulu-4
+    span:
+    - body
+    - 12800
+    - 12800
+  label: 忍品第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-mulu-5
+    span:
+    - body
+    - 16979
+    - 16979
+  label: 精進品第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0013_X_3b-mulu-6
+    span:
+    - body
+    - 20071
+    - 20071
+  label: 禪品第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0013_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 21227
+  label: 地持論義記卷第四之上
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0013_X_4a-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 慧品第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0013_X_4a-mulu-2
+    span:
+    - body
+    - 2167
+    - 2167
+  label: 四攝品第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0013_X_4a-mulu-3
+    span:
+    - body
+    - 6833
+    - 6833
+  label: 論本第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0013_X_4a-mulu-4
+    span:
+    - body
+    - 6837
+    - 6837
+  label: 供養習近無量品第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0013_X_4a-mulu-5
+    span:
+    - body
+    - 15486
+    - 15486
+  label: 菩提分品第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-juan-start
+    span:
+    - body
+    - 0
+    - 19004
+  label: 地持論義記卷第五之下
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 論本第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 住品第四之餘
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-3
+    span:
+    - body
+    - 2418
+    - 2418
+  label: 論本第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-4
+    span:
+    - body
+    - 2422
+    - 2422
+  label: 生品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-5
+    span:
+    - body
+    - 3157
+    - 3157
+  label: 攝品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-6
+    span:
+    - body
+    - 4567
+    - 4567
+  label: 地品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-7
+    span:
+    - body
+    - 5379
+    - 5379
+  label: 行品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0013_X_5b-mulu-8
+    span:
+    - body
+    - 6527
+    - 6527
+  label: 建立品第五
+  type: mulu
+  level: 1
+hash: sha256:597892bd3ce5d38febce86c4214151fc387727235ba0700833693ea48dbe393b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
