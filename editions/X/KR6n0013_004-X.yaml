@@ -8,14 +8,14 @@ body:
   hash: sha256:4d97cf8fbf8204e1d5e3fc2a8d1a878f4f7a93dbf5ec55257a041622518af517
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 地持論義記卷第五之下, id: KR6n0013_X_5b-juan-start, juan_n: 5b, jhead: 地持論義記卷第五之下}
-  - {type: 其他, offset: 10, content: 論本第九, id: KR6n0013_X_5b-mulu-1, level: '1'}
-  - {type: 其他, offset: 10, content: 住品第四之餘, id: KR6n0013_X_5b-mulu-2, level: '2'}
-  - {type: 其他, offset: 2418, content: 論本第十, id: KR6n0013_X_5b-mulu-3, level: '1'}
-  - {type: 其他, offset: 2422, content: 生品第一, id: KR6n0013_X_5b-mulu-4, level: '2'}
-  - {type: 其他, offset: 3157, content: 攝品第二, id: KR6n0013_X_5b-mulu-5, level: '2'}
-  - {type: 其他, offset: 4567, content: 地品第三, id: KR6n0013_X_5b-mulu-6, level: '2'}
-  - {type: 其他, offset: 5379, content: 行品第四, id: KR6n0013_X_5b-mulu-7, level: '2'}
-  - {type: 其他, offset: 6527, content: 建立品第五, id: KR6n0013_X_5b-mulu-8, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 論本第九, id: KR6n0013_X_5b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10, content: 住品第四之餘, id: KR6n0013_X_5b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2418, content: 論本第十, id: KR6n0013_X_5b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2422, content: 生品第一, id: KR6n0013_X_5b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3157, content: 攝品第二, id: KR6n0013_X_5b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4567, content: 地品第三, id: KR6n0013_X_5b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5379, content: 行品第四, id: KR6n0013_X_5b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6527, content: 建立品第五, id: KR6n0013_X_5b-mulu-8, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 18919, content: 地持論義記卷第五之下終, id: KR6n0013_X_5b-juan-end, juan_n: 5b, jhead: 地持論義記卷第五之下終}
 metadata:
   title: 地持論義記
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X39/X39n0704.xml
     old_id: X39n0704
-hash: sha256:8010ecdcab475c17ac1b7db6ee2cbc7f7c13baa1c405e6664f6782064d30ffb8
+hash: sha256:67a97a1f8e945ed86cea3db5831b78935a77941150f5e3e1623ad9d5db25a1e3

@@ -8,12 +8,12 @@ body:
   hash: sha256:e73e831182c2bae985121899b41cdb3e6533f3eb572b7c8930b08416d8ec54c2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 地持論義記第三之下, id: KR6n0013_X_3b-juan-start, juan_n: 3b, jhead: 地持論義記第三之下}
-  - {type: 其他, offset: 10, content: 論本第五, id: KR6n0013_X_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 10, content: 戒品第十之餘, id: KR6n0013_X_3b-mulu-2, level: '2'}
-  - {type: 其他, offset: 12796, content: 論本第六, id: KR6n0013_X_3b-mulu-3, level: '1'}
-  - {type: 其他, offset: 12800, content: 忍品第十一, id: KR6n0013_X_3b-mulu-4, level: '2'}
-  - {type: 其他, offset: 16979, content: 精進品第十二, id: KR6n0013_X_3b-mulu-5, level: '2'}
-  - {type: 其他, offset: 20071, content: 禪品第十三, id: KR6n0013_X_3b-mulu-6, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 論本第五, id: KR6n0013_X_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10, content: 戒品第十之餘, id: KR6n0013_X_3b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12796, content: 論本第六, id: KR6n0013_X_3b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12800, content: 忍品第十一, id: KR6n0013_X_3b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16979, content: 精進品第十二, id: KR6n0013_X_3b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 20071, content: 禪品第十三, id: KR6n0013_X_3b-mulu-6, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 21849, content: 地持論義記卷第三之下, id: KR6n0013_X_3b-juan-end, juan_n: 3b, jhead: 地持論義記卷第三之下}
 metadata:
   title: 地持論義記
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X39/X39n0704.xml
     old_id: X39n0704
-hash: sha256:a9657d47d9f6d8ae464e98716752fc86236de7ba1bcd9590dcffadc2e5b18b89
+hash: sha256:31d0e65ee570cf7851562b758c3d54c48d4d89b0047f5fabb3d5cff148ecc432

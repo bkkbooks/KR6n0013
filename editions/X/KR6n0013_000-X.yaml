@@ -4,7 +4,7 @@ front:
   text: 地持論義記目次卷第一上下卷第二上下卷第三上逸失卷第三下釋方便處戒品之餘釋方便處忍品第十一釋方便處精進品第十二釋方便處禪品第十三卷第四上釋方便處慧品第十四釋方便處四攝品第十五釋方便處供養習近無量品第十六釋方便處菩提分品第十七止如說行十一門中第三菩提具卷等四下卷第五上逸失卷第五下釋次方便處住品第四之餘釋持畢竟方便處生品第一釋畢竟方便處攝品第二釋畢竟方便處地品第三釋畢竟方便處行品第四釋畢竟方便處建立品第五地持論義記目次終
   hash: sha256:92bd7e3fc0a2bf196c615eaf329b6bdb5bbf52d495bbb88c0b317389af3403fd
   markers:
-  - {type: 其他, offset: 0, content: 目次, id: KR6n0013_X_000-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 目次, id: KR6n0013_X_000-mulu-1, level: '1', mulu_type: 其他}
 body:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X39/X39n0704.xml
     old_id: X39n0704
-hash: sha256:f7f5c3f4000524d647bb22c1d6ccb17d7c6c856adb45513fb5002701fb7afa9e
+hash: sha256:79b36e5d40e7dbc781e24d7300a28f1255fd9abf6d40c02d79184657b2545631

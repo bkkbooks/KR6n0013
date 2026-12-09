@@ -8,11 +8,11 @@ body:
   hash: sha256:924126851862dc3b6525b0b4bdcf870b9811c7d3a092094985ce9cf087fe7b75
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 地持論義記卷第四之上, id: KR6n0013_X_4a-juan-start, juan_n: 4a, jhead: 地持論義記卷第四之上}
-  - {type: 其他, offset: 10, content: 慧品第十四, id: KR6n0013_X_4a-mulu-1, level: '2'}
-  - {type: 其他, offset: 2167, content: 四攝品第十五, id: KR6n0013_X_4a-mulu-2, level: '2'}
-  - {type: 其他, offset: 6833, content: 論本第七, id: KR6n0013_X_4a-mulu-3, level: '1'}
-  - {type: 其他, offset: 6837, content: 供養習近無量品第十六, id: KR6n0013_X_4a-mulu-4, level: '2'}
-  - {type: 其他, offset: 15486, content: 菩提分品第十七, id: KR6n0013_X_4a-mulu-5, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 慧品第十四, id: KR6n0013_X_4a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2167, content: 四攝品第十五, id: KR6n0013_X_4a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6833, content: 論本第七, id: KR6n0013_X_4a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6837, content: 供養習近無量品第十六, id: KR6n0013_X_4a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15486, content: 菩提分品第十七, id: KR6n0013_X_4a-mulu-5, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 21227, content: 地持論義記卷第四之上, id: KR6n0013_X_4a-juan-end, juan_n: 4a, jhead: 地持論義記卷第四之上}
 metadata:
   title: 地持論義記
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X39/X39n0704.xml
     old_id: X39n0704
-hash: sha256:31dc70dc688b88d19f739c4dc41573c6c840c0fcc6be4c8b24888f9d1019ed35
+hash: sha256:8063ec2f1b0289507e5b57b7136186c94d79b0cf931cd165641d96f88b0e4ff5
